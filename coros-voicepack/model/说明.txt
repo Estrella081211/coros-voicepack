@@ -1,0 +1,17 @@
+把语音模型放在这个目录里。
+
+推荐（已验证可用）——大肥鱼：
+
+  da_fei_yu-e12.ckpt      148 MB   GPT 权重
+  da_fei_yu_e15_s300.pth   81 MB   SoVITS 权重
+  dafeiyu_ref.wav         270 KB   参考音频
+  prompt.txt                       参考音频对应的文字
+
+获取方式：
+  1. 双击上一层的「下载大肥鱼.cmd」自动下载
+  2. 或手动从 https://www.modelscope.cn/datasets/sirmn6/da-fei-yu-gpt-sovits 下载
+
+用自己的音色也可以，同样放四样：
+  任意名字.ckpt / 任意名字.pth / 参考音频.wav / 参考音频文字.txt
+
+许可提醒：大肥鱼标注为非商业使用（CC BY-NC 4.0），请勿商用。
