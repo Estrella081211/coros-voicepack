@@ -1,0 +1,24 @@
+# model weights: never commit these (licence + size)
+model/*
+!model/说明.txt
+
+# generated audio
+*.wav
+*.mp3
+*.flac
+
+# pack artifacts
+*.bin
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
