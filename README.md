@@ -176,7 +176,8 @@ coros-voicepack\
 ├── model\                 ← 下载的音色放这里
 ├── docs\
 │   ├── FORMAT.md          ← HF 容器格式规范
-│   └── PITFALLS.md        ← 排坑手册（三个坑的诊断方法）
+│   ├── PITFALLS.md        ← 排坑手册（三个坑的诊断方法）
+│   └── TEXTS.md           ← 551 条片段内容对照表
 └── scripts\
     ├── coros_voice.py     ← info / extract / verify / repack
     ├── preflight.py       ← 环境自检
