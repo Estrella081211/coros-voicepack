@@ -17,6 +17,8 @@
 | COROS PACE 3 | ⚠️ 实验性 | 资源结构与 PACE 4 相同，但 505–537 段的 ID 顺序不同，必须按 ID 匹配 |
 | 其他机型 | ❌ 未测试 | 请先做单字节测试确认格式 |
 
+> 换机型的具体差异与操作见 [docs/MODELS.md](docs/MODELS.md)。
+>
 > **注意**：不同机型/固件版本的索引顺序可能不同。按序号直接替换可能导致语音错位，
 > 建议一律按厂商 ID 匹配。
 
@@ -189,12 +191,14 @@ coros-voicepack\
 ├── docs\
 │   ├── FORMAT.md          ← HF 容器格式规范
 │   ├── PITFALLS.md        ← 排坑手册（三个坑的诊断方法）
-│   └── TEXTS.md           ← 551 条片段内容对照表
+│   ├── TEXTS.md           ← 551 条片段内容对照表
+│   └── MODELS.md          ← 多机型差异与按 ID 匹配方法
 └── scripts\
     ├── coros_voice.py     ← info / extract / verify / repack
     ├── preflight.py       ← 环境自检
     ├── gen_tts.py         ← TTS 生成
-    ├── build_pack.py      ← 打包
+    ├── build_pack.py      ← 打包（按序号）
+    ├── build_pack_by_id.py ← 打包（按 ID，换机型用）
     └── num2cn.py          ← 数字转中文
 ```
 
